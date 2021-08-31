@@ -1,3 +1,3 @@
 Tutorials
 
-> Angle is study oriented but still with practical steps
+> Angle is **learning oriented** but offering practical aspects to someone studying the system.
