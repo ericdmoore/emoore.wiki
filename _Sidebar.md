@@ -1,4 +1,6 @@
 1. [Overview](https://github.com/ericdmoore/emoore/wiki)
+   
+    1. [Getting Started](https://github.com/ericdmoore/emoore/wiki/Getting-Started) 
 2. [Concepts](https://github.com/ericdmoore/emoore/wiki/Concepts)
 
     1. [Authentication](https://github.com/ericdmoore/emoore/wiki/Authentication)
