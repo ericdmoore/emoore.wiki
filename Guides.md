@@ -1,3 +1,3 @@
 Guides
 
-> Angle is **problem oriented** but working through practical steps
+> Angle is **problem oriented** and works through practical steps
